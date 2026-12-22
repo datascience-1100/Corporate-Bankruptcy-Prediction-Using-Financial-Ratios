@@ -172,8 +172,6 @@ M.S. in Quantitative Economics
 University of Connecticut
 
 - [LinkedIn](https://www.linkedin.com/in/rinamondal)
-- [Portfolio](https://datascience-1100.github.io/My-Portfolio-Website/index.html)
-- [GitHub](https://github.com/datascience-1100)
 
 ## References
 
