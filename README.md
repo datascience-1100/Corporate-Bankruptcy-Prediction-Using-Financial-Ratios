@@ -13,7 +13,7 @@
 
 - [Live Project – HTML Report](https://datascience-1100.github.io/Corporate-Bankruptcy-Prediction-Using-Financial-Ratios/project_bankruptcy_prediction.html)
 - [Research Paper – PDF](./Bankruptcy_Research_Report_Rina_Mondal.pdf)
-- [Jupyter Notebook – Python Code](./Corporate_Bankruptcy_Prediction_Using_Financial_Ratios.ipynb)
+- [Jupyter Notebook – Python Code](./Corporate_Bankruptcy_Prediction_Using_Financial_Ratios (1).ipynb)
 - [Dataset](./5year.arff)
 
 ## Project Overview
